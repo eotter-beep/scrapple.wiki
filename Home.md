@@ -8,4 +8,4 @@ You will learn how to use Scrapple!
 
 Create a `test.js` file or any name with `.js`
 
-run it with ```node [your name here].js``` in the terminal, it will use a http proxy and fetch the source to show it to you and get it displayed on `localhost:8080`
+run it with ```node scrapple.js``` in the terminal, it will use a http proxy and fetch the source to show it to you and get it displayed on `localhost:8080`
